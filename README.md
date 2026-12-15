@@ -1,177 +1,65 @@
-# 👋 Hi, I'm Shakoor Hussain
+<a href="https://portfolio-blush-mu-v9mtwz74aj.vercel.app/">
+  <img src="banner.png" alt="Shakoor Hussain: AI Engineer and SOC Analyst. Open my portfolio." width="100%">
+</a>
 
-### Software Engineer | Full-Stack Development | Generative AI
+# Hi, I'm Shakoor Hussain
 
-Software Engineer with a strong foundation in full-stack web development using
-the **MERN stack and Django**, with hands-on experience applying **Generative AI**
-to real product features.
+I'm an **AI Engineer** at Liztek in Lahore, Pakistan. I turn AI models into products people can use at work, from the backend API to the screen. I also have hands-on **SOC Analyst L1** experience, so I build AI with security in mind.
 
-I work with technologies including React.js, Node.js/Express, REST APIs,
-SQL/NoSQL databases, LangChain, RAG, OpenAI, Groq, and Gemini APIs.
+**See my portfolio:** [as an AI Engineer](https://portfolio-blush-mu-v9mtwz74aj.vercel.app/?view=ai) or [as a SOC Analyst](https://portfolio-blush-mu-v9mtwz74aj.vercel.app/?view=soc)
 
----
+[LinkedIn](https://www.linkedin.com/in/shakoor-hussain-4a7243317/) | [shakoorhussain395@gmail.com](mailto:shakoorhussain395@gmail.com)
 
-## 🧑‍💻 About Me
+## How I work
 
-- 🎓 **BS Information Technology** — University of the Punjab
-- 💻 Software Engineer focused on **Full-Stack Development**
-- 🤖 Hands-on experience with **Generative AI**
-- 🌐 Experience with **MERN Stack & Django**
-- ☁️ Growing exposure to **CI/CD, Railway, and AWS**
-- 🔍 Interested in building scalable, real-world software solutions
+I understand the business before I write code.
 
----
+1. **Understand the problem:** who has it, and what it costs them today.
+2. **Learn the domain:** the rules and language of the field.
+3. **Map the workflow:** find the step where a feature helps most.
+4. **Build what is worth it:** if a feature adds no value, I leave it out.
 
-## ⚡ Tech Stack
+## What I have built
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **UniDocAI** ([live demo](https://uni-doc-ai.vercel.app/)) | Turns PDFs into formatted university documents for 10+ Pakistani universities | React.js, Node.js, MongoDB, Groq (LLaMA 3.3 70B) |
+| **Lookify** ([live demo](https://lookify-7cn5.vercel.app/)) | Fashion store with AI virtual try-on and Stripe payments. My final year project | React.js, Node.js, MongoDB, Vertex AI, Stripe |
+| **InterviewIQ** | Voice-based mock interviews with scored and explained answers | Django, React.js, Deepgram |
+| **BugSentinel AI** | Scans source code and logs to flag, classify and explain bugs | Django, React.js |
 
-### Frontend
-![React](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux_Toolkit-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge)
-![MUI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+At Liztek I work on private company products, so their code is not here. My work there includes an LLM gateway, AI agent controls with MCP, an LLM evaluation module, hybrid document search and a workflow automation engine.
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+## Experience
 
-### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+| Role | Company | Dates |
+| --- | --- | --- |
+| **AI Engineer** | Liztek | Sep 2026 – Present |
+| **AI and Full Stack Developer** (3-Month Contract) | Recurso Lab | May 2026 – Jul 2026 |
+| **MERN Stack Developer Intern** | NETSOL Technologies | Jul 2025 – Aug 2025 |
+| **SOC Analyst L1 Intern** | IT Solera Pvt. Ltd. | 3 Months, 2025 |
 
-### AI / ML
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+## Skills
 
-**AI/ML:** OpenAI API • Groq • Gemini • LangChain • RAG • Prompt Engineering • Hugging Face
+**AI**
+- **Generative AI:** LLMs, RAG, AI Agents, LangChain, LangGraph, MCP, Function Calling, Prompt Engineering
+- **LLM engineering:** Evaluation, Guardrails, Observability, Embeddings, Vector Databases, Hybrid Search
+- **Models and APIs:** OpenAI, Anthropic Claude, Google Gemini, Vertex AI, Groq, Azure OpenAI, Deepgram
 
-### Cloud & DevOps
+**Software**
+- **Backend:** Python, FastAPI, Django, Node.js, Express.js, Celery
+- **Frontend:** React.js, Next.js, TypeScript, Tailwind CSS
+- **Data and cloud:** PostgreSQL, MongoDB, MySQL, Redis, Docker, AWS, GitHub Actions, n8n
 
-**GitHub Actions (CI/CD)** • **Railway** • **AWS Lambda** • **AWS S3** • **AWS EC2** • **AWS CDK**
+**Security**
+- **SIEM and SOC:** Wazuh, alert triage, log analysis, incident response
+- **Network and endpoint:** Suricata, Snort, Sophos, FortiGate, Sysmon, file integrity monitoring
+- **Threat intelligence:** VirusTotal, AbuseIPDB
 
-### Tools
+## Education and certifications
 
-**Git/GitHub** • **Vercel** • **Render** • **Postman** • **Stripe**
-
----
-
-## 💼 Professional Experience
-
-### NETSOL Technologies Inc.
-**MERN Stack Developer Intern**  
-📍 Lahore, Pakistan | 📅 07/2025 – 08/2025
-
-- Completed a full internship developing internal applications and RESTful APIs.
-- Integrated RESTful APIs into frontend modules under mentor guidance.
-- Collaborated with senior engineers to strengthen backend architecture and
-  database design practices in a production codebase.
-
----
-
-### Recurso Lab
-**AI + Full Stack Developer Intern**  
-📍 Lahore, Pakistan | 📅 2026
-
-- Built **BugSentinel AI**, an AI-powered bug detection tool using Django and React.
-- Developed functionality to analyze source code and logs to flag and explain issues.
-- Developed **InterviewIQ**, a voice-based mock interview platform.
-- Used **Deepgram Nova-2** for speech-to-text and **Aura-2** for voice responses.
-
----
-
-## 🚀 Featured Projects
-
-### 👗 Lookify — Final Year Project
-
-**React.js • MongoDB • Stripe**
-
-A full-stack AI-powered fashion e-commerce platform with three user roles:
-
-**Customer • Seller • Admin**
-
-#### Features
-- AI virtual try-on for photo-based outfit preview
-- Product catalog
-- Shopping cart
-- Order lifecycle
-- Seller Dashboard
-- Sales reporting
-- Stripe payment integration
-
-📅 **2025 – 2026**
-
----
-
-### 🏠 House Price Prediction
-
-**Python • Scikit-learn • Seaborn**
-
-- Trained a Linear Regression model on **191,000+ rows** from the Zameen.com dataset.
-- Built the model to predict house prices.
-- Compared performance with and without PCA.
-- Built an end-to-end pipeline covering:
-  - Data cleaning
-  - Feature scaling
-  - Visualization
-  - Accuracy evaluation
-  - RMSE evaluation
-
-📅 **2025**
-
----
-
-## 🎓 Education
-
-### University of the Punjab (PU)
-
-**BS Information Technology**
-
-📍 Lahore, Pakistan  
-📅 **11/2022 – 06/2026**
-
----
-
-## 🏆 Certifications & Achievements
-
-- **Generative AI Bootcamp (2 Weeks)**
-  - LangChain
-  - LangGraph
-  - LangSmith
-  - RAG
-  - GraphRAG
-  - Fine-Tuning
-  - Function Calling
-
-- **Netsol Technologies — 6-Month AI/ML Certificate**
-- **Google Cybersecurity Professional Certificate**
-- **Google SQL Certificate**
-- **ITU Programming Competition Participant**
-- **TEVTA Computer Operator Certificate**
-
----
-
-## 🤝 Let's Connect
-
-📧 **Email:** shakoorhussain395@gmail.com
-
-🔗 **LinkedIn:** [www.linkedin.com/in/shakoor-hussain-4a7243317](#)
-
-💻 **GitHub:** [https://github.com/ShakoorHussain/ShakoorHussain](#)
-
-🌐 **Portfolio:** [https://portfolio-blush-mu-v9mtwz74aj.vercel.app/](#)
-
----
-
-### 💡 Building with code, exploring AI, and continuously learning.
+- **BS Information Technology**, University of the Punjab, Lahore (Nov 2022 – Jun 2026)
+- Generative AI Bootcamp (6-Month AI/ML Certificate), NETSOL Technologies
+- Google Cybersecurity Professional Certificate
+- Introduction to ITIL® V4
+- Google SQL Certificate
